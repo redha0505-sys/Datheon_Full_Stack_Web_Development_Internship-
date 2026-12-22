@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Redha M S — computer engineering student exploring data analytics, software development and enterprise technology.">
+  <meta name="color-scheme" content="light dark">
+  <title>Redha M S | Developer Portfolio</title>
+  <script>
+    try {
+      const saved = localStorage.getItem('redha-theme');
+      document.documentElement.dataset.theme = saved === 'dark' || saved === 'light' ? saved : 'light';
+    } catch (_) {}
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Redha M S home"><span class="brand-mark">R.</span><span>Redha M S</span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="navigation"><span></span><span></span><span></span></button>
+      <nav id="navigation" class="nav" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode"><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Dark</span></button>
+    </div>
+  </header>
+  <main id="main">
+    <section id="home" class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> B.Tech Computer Engineering · Chennai</p>
+        <h1>Hi, I'm Redha.<br> <span>Turning ideas into<br class="wide-break"> practical solutions.</span></h1>
+        <p class="hero-description">I explore software development, data analytics and enterprise technologies through hands-on projects and internships. I enjoy making complex information easier to understand.</p>
+        <div class="actions"><a class="button primary" href="#projects">Explore my projects <span aria-hidden="true">↗</span></a><a class="button secondary" href="#contact">Get in touch</a></div>
+      </div>
+      <aside class="hero-panel" aria-label="Profile highlights">
+        <div class="panel-top"><span class="panel-caption">My focus</span><span class="panel-symbol" aria-hidden="true">✳</span></div>
+        <div class="profile-monogram" aria-hidden="true">R<span>.</span></div>
+        <div class="panel-bottom"><p>Building at the intersection of software and data.</p><div class="panel-tags"><span>Python</span><span>SQL</span><span>Power BI</span></div></div>
+      </aside>
+    </section>
+    <div class="quick-strip"><div class="container quick-grid"><div><strong>2024–2028</strong><span>B.Tech programme</span></div><div><strong>8.7 / 10</strong><span>CGPA · Resume, Dec 2026</span></div><div><strong>6</strong><span>Featured academic projects</span></div><div><strong>Chennai</strong><span>Based in Tamil Nadu, India</span></div></div></div>
+    <section id="about" class="section container">
+      <div class="section-heading"><div><p class="eyebrow">About me</p><h2>Curious by nature.<br>Practical by approach.</h2></div><p>I'm a third-year student at SRM Institute of Science and Technology, Ramapuram, developing my technical foundation through academic work, training and industry exposure.</p></div>
+      <div class="about-grid">
+        <article class="info-card"><h3>What I do</h3><p>I build Python applications, explore web development, work with structured databases and create dashboards that communicate insights clearly.</p></article>
+        <article class="info-card"><h3>What I'm learning</h3><p>I'm currently gaining exposure to SAP, ERP business processes and cloud integration during my internship at QCloud Tech.</p></article>
+        <article class="info-card"><h3>How I work</h3><p>I value problem solving, clear presentations, communication and teamwork. I'm comfortable communicating in English, Tamil, Urdu and Hindi.</p></article>
+      </div>
+    </section>
+    <section id="skills" class="section alternate"><div class="container">
+      <div class="section-heading"><div><p class="eyebrow">Technical toolkit</p><h2>Skills & technologies</h2></div><p>Tools and concepts I've used in coursework, training and projects.</p></div>
+      <div class="skill-grid">
+        <article class="skill-card"><span class="skill-icon">Py</span><h3>Python</h3><p>Programming & application development</p></article>
+        <article class="skill-card"><span class="skill-icon">SQL</span><h3>SQL & MySQL</h3><p>Relational databases and queries</p></article>
+        <article class="skill-card"><span class="skill-icon">BI</span><h3>Power BI</h3><p>Dashboards and visualization</p></article>
+        <article class="skill-card"><span class="skill-icon">XL</span><h3>Excel</h3><p>Data cleaning and analysis</p></article>
+        <article class="skill-card"><span class="skill-icon">&lt;/&gt;</span><h3>HTML, CSS & JavaScript</h3><p>Responsive web interfaces</p></article>
+        <article class="skill-card"><span class="skill-icon">ML</span><h3>Machine learning</h3><p>Clustering and computer vision projects</p></article>
+        <article class="skill-card"><span class="skill-icon">ST</span><h3>Streamlit & Flask</h3><p>Python-based web applications</p></article>
+        <article class="skill-card"><span class="skill-icon">ERP</span><h3>SAP fundamentals</h3><p>ERP and integration concepts · learning</p></article>
+      </div>
+    </div></section>
+    <section id="projects" class="section container">
+      <div class="section-heading"><div><p class="eyebrow">Selected work</p><h2>Featured projects</h2></div><p>Academic projects that bring together programming, data and real-world problem solving.</p></div>
+      <div class="project-grid">
+        <article class="project-card"><div class="project-art art-doc"><div class="mini-window"><span>DOCUMENT ANALYSIS</span><div class="doc-row"><div class="doc-sheet"><i></i><i></i><i></i><i></i></div><div class="doc-summary"><b>Summary</b><i></i><i></i><i></i></div></div></div></div><div class="project-content"><p class="category">AI · Document processing</p><h3>AI Document Analyzer</h3><p>Summarize uploaded PDFs, translate extracted insights and generate audio and word clouds.</p><div class="tags"><span>Python</span><span>Streamlit</span><span>PDF</span></div><button class="project-open" data-project="analyzer">Project details <span aria-hidden="true">↗</span></button></div></article>
+        <article class="project-card"><div class="project-art art-movie"><div class="mini-window"><span>RECOMMENDATION ENGINE</span><div class="cluster-visual"><div class="cluster one"><i></i><i></i><i></i><i></i></div><div class="cluster two"><i></i><i></i><i></i><i></i></div><div class="cluster three"><i></i><i></i><i></i><i></i></div></div></div></div><div class="project-content"><p class="category">Machine learning</p><h3>Movie Recommendation System</h3><p>Recommend movies using text features, cosine similarity and K-means clustering.</p><div class="tags"><span>Python</span><span>TF-IDF</span><span>K-means</span></div><button class="project-open" data-project="movie">Project details <span aria-hidden="true">↗</span></button></div></article>
+        <article class="project-card"><div class="project-art art-data"><div class="mini-window"><span>MUSIC ANALYTICS</span><div class="chart-visual"><div class="fake-bars"><i></i><i></i><i></i><i></i><i></i></div><div class="fake-ring"></div></div></div></div><div class="project-content"><p class="category">Business intelligence</p><h3>Spotify Analytics Dashboard</h3><p>Explore music streaming trends, languages, genres and audience segments through interactive visualizations.</p><div class="tags"><span>Power BI</span><span>Excel</span><span>Data analytics</span></div><button class="project-open" data-project="spotify">Project details <span aria-hidden="true">↗</span></button></div></article>
+        <article class="project-card"><div class="project-art art-school"><div class="mini-window"><span>FEE MANAGEMENT</span><div class="fake-table"><i></i><i></i><i></i><i></i></div></div></div><div class="project-content"><p class="category">Full-stack development</p><h3>School Fee Management System</h3><p>Organize student fee records and payments using a web application and relational database.</p><div class="tags"><span>Flask</span><span>MySQL</span><span>JavaScript</span></div><button class="project-open" data-project="school">Project details <span aria-hidden="true">↗</span></button></div></article>
+        <article class="project-card"><div class="project-art art-sign"><div class="mini-window"><span>GESTURE RECOGNITION</span><div class="recognition"><div class="gesture-box"><span>✋</span></div><div><b>Detection</b><i></i><i></i></div></div></div></div><div class="project-content"><p class="category">Computer vision</p><h3>Real-Time Sign Language Interpreter</h3><p>Recognize hand gestures from webcam footage with a trained object-detection model.</p><div class="tags"><span>OpenCV</span><span>TensorFlow</span><span>SSD MobileNet</span></div><button class="project-open" data-project="sign">Project details <span aria-hidden="true">↗</span></button></div></article>
+        <article class="project-card"><div class="project-art art-network"><div class="mini-window"><span>DNS LOOKUP</span><div class="terminal-visual"><p>&gt; query example.com</p><p>✓ Record: A</p><p>✓ Record: MX</p><p>✓ Record: TXT</p></div></div></div><div class="project-content"><p class="category">Computer networks</p><h3>DNS Query Tool</h3><p>Query multiple DNS record types with configurable resolvers, retries and CSV export.</p><div class="tags"><span>Python</span><span>dnspython</span><span>Streamlit</span></div><button class="project-open" data-project="dns">Project details <span aria-hidden="true">↗</span></button></div></article>
+      </div>
+    </section>
+    <section id="experience" class="section alternate"><div class="container">
+      <div class="section-heading"><div><p class="eyebrow">Career journey</p><h2>Experience & education</h2></div><p>Hands-on industry exposure, academic learning and professional development.</p></div>
+      <div class="experience-grid">
+        <div><h3 class="subheading">Internship experience</h3><div class="timeline">
+          <article><p class="date">Dec 2026 – Present</p><h3>Intern · QCloud Tech</h3><p>Learning SAP fundamentals, ERP functional modules, business workflows and Cloud Integration concepts.</p></article>
+          <article><p class="date">Jun – Jul 2026</p><h3>Summer Intern · Neo Orange Technologies</h3><p>Worked with Power BI, data cleaning, visualization and business reporting.</p></article>
+          <article><p class="date">Feb 2025</p><h3>Intern · VEI Technologies</h3><p>Gained exposure to a professional technology environment and foundational project work.</p></article>
+        </div></div>
+        <div><h3 class="subheading">Education & training</h3><div class="timeline">
+          <article><p class="date">2024 – 2028</p><h3>B.Tech · Computer Engineering</h3><p>SRM Institute of Science and Technology, Ramapuram, Chennai.</p></article>
+          <article><p class="date">Completed Nov 2026</p><h3>Python Programming Course</h3><p>Python fundamentals and problem-solving training.</p></article>
+          <article><p class="date">Jul 2026</p><h3>Community Connect · Green Voice Global</h3><p>Volunteering in environmental awareness, beach clean-up, gardening and waste segregation.</p></article>
+        </div></div>
+      </div>
+    </div></section>
+    <section id="contact" class="section container">
+      <div class="contact-panel"><div><p class="eyebrow">Let's connect</p><h2>Interested in collaborating?</h2><p>I'm open to learning opportunities, internships and conversations about software and data analytics.</p></div>
+        <div class="contact-actions"><a href="https://www.linkedin.com/in/redha-m-s-792490423/" class="button primary" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a><a href="#experience" class="button secondary">View credentials</a><!-- Optional email and GitHub links are enabled in script.js. --><a id="email-link" class="button secondary" hidden>Email me</a><a id="github-link" class="button secondary" target="_blank" rel="noopener noreferrer" hidden>GitHub ↗</a></div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="container footer-inner"><p>© <span id="year">2026</span> Redha M S</p><a href="#home">Back to top ↑</a></div></footer>
+  <dialog id="project-dialog" aria-labelledby="dialog-title"><div class="dialog-inner"><button class="close-dialog" type="button" aria-label="Close project details">×</button><p class="eyebrow" id="dialog-category"></p><h2 id="dialog-title"></h2><p id="dialog-description"></p><h3>Key features</h3><ul id="dialog-features"></ul><h3>Technologies</h3><div id="dialog-tags" class="tags"></div><a id="dialog-source" class="button secondary" target="_blank" rel="noopener noreferrer" hidden>View source code ↗</a></div></dialog>
+</body>
+</html>

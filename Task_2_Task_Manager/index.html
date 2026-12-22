@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="A personal task manager with local browser storage."><title>Daylist — Task Manager</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head>
+<body>
+<a class="skip" href="#main">Skip to tasks</a>
+<div class="layout">
+<aside class="sidebar">
+<a class="brand" href="#"><span class="logo" aria-hidden="true">✓</span><span>daylist<span class="brand-dot">.</span></span></a>
+<p class="side-label">WORKSPACE</p>
+<nav aria-label="Task status" id="status-nav">
+<button type="button" data-filter="all" aria-pressed="true"><span aria-hidden="true">▤</span> All tasks <span class="count" id="nav-all">0</span></button>
+<button type="button" data-filter="active" aria-pressed="false"><span aria-hidden="true">◷</span> Active <span class="count" id="nav-active">0</span></button>
+<button type="button" data-filter="completed" aria-pressed="false"><span aria-hidden="true">✓</span> Completed <span class="count" id="nav-completed">0</span></button>
+</nav>
+<p class="side-label category-label">CATEGORIES</p>
+<nav id="categories" aria-label="Task category">
+<button type="button" data-category="all" aria-pressed="true">All categories</button>
+<button type="button" data-category="Work" aria-pressed="false"><i class="dot work"></i> Work</button>
+<button type="button" data-category="Personal" aria-pressed="false"><i class="dot personal"></i> Personal</button>
+<button type="button" data-category="Study" aria-pressed="false"><i class="dot study"></i> Study</button>
+</nav>
+<div class="sidebar-footer"><span class="profile">R</span><div><b>Redha M S</b><small>Personal workspace</small></div></div>
+</aside>
+<main id="main" class="main">
+<header class="top"><div><p class="date" id="today-label"></p><h1>My tasks</h1><p class="intro">Make time for what matters.</p></div><button class="primary" id="new-task" type="button">＋ New task</button></header>
+<section class="stats" aria-label="Task overview">
+<article class="stat"><span>Total tasks</span><strong id="total">0</strong><small>All planned activities</small></article>
+<article class="stat"><span>In progress</span><strong id="active">0</strong><small>Tasks to get done</small></article>
+<article class="stat"><span>Completed</span><strong id="completed">0</strong><small>Checked off your list</small></article>
+<article class="stat progress-stat"><span>Completion</span><strong id="percent">0%</strong><progress id="progress" max="100" value="0" aria-label="Task completion percentage"></progress></article>
+</section>
+<section class="panel" aria-labelledby="form-heading">
+<div class="panel-title"><h2 id="form-heading">Add a task</h2><button id="cancel-edit" type="button" class="secondary" hidden>Cancel edit</button></div>
+<form id="task-form"><div class="form-field task-field"><label for="title">Task name</label><input id="title" required maxlength="120" placeholder="e.g. Review JavaScript notes"></div>
+<div class="form-field"><label for="category">Category</label><select id="category"><option>Work</option><option>Personal</option><option>Study</option></select></div>
+<div class="form-field"><label for="due">Due date</label><input id="due" type="date"></div><button id="save-task" class="primary" type="submit">Add task</button></form>
+</section>
+<section class="panel list-panel" aria-labelledby="list-title">
+<div class="list-header"><div><h2 id="list-title">All tasks</h2><p id="list-summary">0 tasks</p></div><div class="list-controls"><label class="sr-only" for="search">Search tasks</label><input type="search" id="search" placeholder="Search tasks…"><label class="sr-only" for="sort">Sort tasks</label><select id="sort"><option value="new">Newest first</option><option value="due">Due date</option><option value="alpha">A–Z</option></select></div></div>
+<ul id="task-list" aria-label="Tasks"></ul>
+<div id="empty" class="empty"><span class="empty-icon" aria-hidden="true">✓</span><h3 id="empty-title">Nothing on your list yet</h3><p id="empty-copy">Add your first task above and start planning your day.</p></div>
+<p id="feedback" role="status" aria-live="polite"></p>
+</section>
+<p class="foot">Your tasks are stored in this browser. No account or server required.</p>
+</main></div>
+<dialog id="confirm-delete" aria-labelledby="delete-heading"><form method="dialog"><h2 id="delete-heading">Delete task?</h2><p id="delete-message"></p><div class="dialog-actions"><button value="cancel" class="secondary">Cancel</button><button value="delete" class="danger">Delete task</button></div></form></dialog>
+</body></html>

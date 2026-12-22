@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Global weather search and five-day forecast dashboard."><title>Atmos — Weather Forecast</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head>
+<body>
+<header class="header"><div class="container header-inner"><a href="#" class="brand"><span class="logo" aria-hidden="true">☀</span> atmos<span>.</span></a><span class="header-caption">Weather forecast</span><div class="unit-toggle" aria-label="Temperature unit"><button id="celsius" aria-pressed="true" type="button">°C</button><button id="fahrenheit" aria-pressed="false" type="button">°F</button></div></div></header>
+<main class="container">
+<section class="search-area"><div><h1>Weather, wherever.</h1><p>Find current conditions and the next five days of weather for any city.</p></div><form id="city-form"><label class="sr-only" for="city">Search city</label><div class="search-box"><span aria-hidden="true">⌕</span><input id="city" type="search" placeholder="Search for a city…" required minlength="2" maxlength="100" autocomplete="off"><button type="submit" id="search-button">Search</button></div></form><div class="quick-cities"><span>Explore</span><button data-city="Chennai" type="button">Chennai</button><button data-city="London" type="button">London</button><button data-city="Dubai" type="button">Dubai</button><button data-city="Tokyo" type="button">Tokyo</button></div></section>
+<div id="loading" role="status" hidden><span class="spinner" aria-hidden="true"></span><span id="loading-text">Fetching weather…</span></div>
+<div id="error" role="alert" hidden><strong>Weather unavailable</strong><p id="error-message"></p><button id="retry" type="button">Try again</button></div>
+<section class="results" id="results" hidden aria-label="Matching cities"><div><h2>Choose a location</h2><p>Multiple cities matched your search.</p></div><div id="locations" class="location-list"></div></section>
+<div id="dashboard" hidden>
+<section class="weather-hero" id="weather-hero" data-condition="clear" aria-label="Current weather">
+<div class="hero-top"><div><p id="local-date" class="local-date"></p><h2 id="location"></h2><p id="updated"></p></div><button id="refresh" type="button" class="refresh" aria-label="Refresh weather">↻ Refresh</button></div>
+<div class="hero-body"><div class="weather-main"><span class="temp" id="temp"></span><p id="condition"></p><p id="feels-like"></p></div><span id="hero-icon" class="hero-icon" aria-hidden="true"></span></div>
+<div class="hero-bottom"><span id="high-low"></span><span id="timezone"></span></div>
+</section>
+<section class="metrics" aria-label="Weather details">
+<article><span class="metric-symbol">◉</span><div><h3>Humidity</h3><strong id="humidity"></strong><p>Relative humidity</p></div></article>
+<article><span class="metric-symbol">≋</span><div><h3>Wind speed</h3><strong id="wind"></strong><p>At 10 m height</p></div></article>
+<article><span class="metric-symbol">◎</span><div><h3>Pressure</h3><strong id="pressure"></strong><p>Surface pressure</p></div></article>
+<article><span class="metric-symbol">◒</span><div><h3>Precipitation</h3><strong id="precip"></strong><p>Current interval</p></div></article>
+</section>
+<section class="forecast-section"><div class="section-header"><h2>5-day forecast</h2><p>Daily high and low temperatures</p></div><div class="forecast" id="forecast"></div></section>
+<p class="forecast-note">Current conditions and forecasts are weather-model estimates; local observations may differ.</p>
+</div>
+<section class="welcome" id="welcome"><span aria-hidden="true">☀</span><h2>Explore your next forecast</h2><p>Search for a city to see weather conditions and daily temperatures.</p></section>
+</main>
+<footer class="container footer"><span>Built by Redha M S · Datheon Task 3</span><span>Weather data by <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a> · <a href="https://www.geonames.org/" target="_blank" rel="noopener noreferrer">GeoNames</a></span></footer>
+</body></html>
